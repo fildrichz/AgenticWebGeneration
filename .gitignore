@@ -1,0 +1,16 @@
+# Secrets
+.env
+.env.*
+
+# Generated output
+communications.log
+project_summary.html
+project_output/
+
+# Editor / tool settings
+.vscode/
+.claude/
+
+# Python
+__pycache__/
+*.pyc
